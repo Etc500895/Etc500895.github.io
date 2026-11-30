@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+.btn {
+    text-decoration: none;
+    background-color: teal;
+    color: white;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.nav1 {
+    display: flex;
+    gap: 10%;
+}
+header {
+    background-color: aquamarine;
+    padding: 25px 0px;
+}
+nav a {
+    color: rgb(140, 78, 185);
+    text-decoration: none;
+    margin: 10px px;
+    font-weight: bolder;
+}
+
