@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+
+img {
+    width: 100%;
+    object-fit: cover;
+}
+
+#navbar {
+    background: linear-gradient(to bottom, teal, #3e6d3e);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#navbar a {
+    text-decoration: none;
+    color: white;
+    padding: 24px;
+}
+
+.centered-hero {
+    background-image: url("../images/hi-res/urban-hi-res-2nse.jpg");
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-evenly;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: navy;
+    color: white;
+    padding: 14px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.basic-grid-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+}
+
+#grid {
+    padding-top: 66px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    flex: 1;
+    border: 3px solid #bfefff;
+    padding: 36px;
+    text-align: center;
+    margin: 36px;
+}
+
+.card h3 {
+    font-size: 36px;
+    margin: 0px;
+}
+
+@media screen and (max-width: 1000px) {
+    header nav {
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+}   
+nav {
+    flex: 100%;
+}
+#main .gallery {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+@media screen and (max-width: 700px) {
+    header nav {
+        flex-direction: column;
+    }
+    nav .logo {
+        margin-right: 0px;
+    }
+    h3 {
+        font-size: 2rem;
+    }
+    #grid #basic-grid-gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 40vh;
+    }
+}
+.card-container {
+    flex-direction: column;
+}
