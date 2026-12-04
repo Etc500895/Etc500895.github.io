@@ -9,6 +9,11 @@ img {
     width: 100%;
     object-fit: cover;
 }
+.sc {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0px auto;
+}
 .centered-hero {
     background-image: url("../images/naturehero.jpg");
     background-size: cover;
@@ -19,8 +24,11 @@ img {
     text-align: center;
     justify-content: center;
 }
-#navbar {
+header {
     background: linear-gradient(to bottom, teal, #3e6d3e);
+}
+#navbar {
+    
     display: flex;
     align-items: center;
 }
@@ -38,5 +46,5 @@ img {
     gap: 24px;
 }
 #grid {
-    padding-top: 66px;
+    text-align: center;
 }
